@@ -1,6 +1,6 @@
 {
 	"name": "@yusukeshib/pi-token-counter",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Append each tool's own output token cost to its tool-use row, color-coded by size.",
 	"keywords": [
 		"pi-package",
@@ -22,6 +22,7 @@
 	},
 	"files": [
 		"extensions/",
+		"assets/",
 		"README.md",
 		"LICENSE"
 	],
@@ -48,6 +49,7 @@
 	"pi": {
 		"extensions": [
 			"./extensions"
-		]
+		],
+		"image": "https://raw.githubusercontent.com/yusukeshib/pi-token-counter/main/assets/preview.png"
 	}
 }

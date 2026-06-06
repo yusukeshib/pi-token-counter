@@ -6,6 +6,8 @@ contribution to the context (its result content) — not the cumulative total.
 
 ## What it looks like
 
+![pi-token-counter in action](assets/preview.png)
+
 Each tool-use row gains a trailing token count, colored by how much it adds:
 
 ```text
