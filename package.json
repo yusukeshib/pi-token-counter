@@ -1,0 +1,51 @@
+{
+	"name": "@yusukeshib/pi-token-counter",
+	"version": "0.1.0",
+	"description": "Append each tool's own output token cost to its tool-use row, color-coded by size.",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"tokens",
+		"context",
+		"usage"
+	],
+	"type": "module",
+	"license": "MIT",
+	"author": "Yusuke Shibata <yusukeshib@gmail.com>",
+	"homepage": "https://github.com/yusukeshib/pi-token-counter#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/yusukeshib/pi-token-counter.git"
+	},
+	"bugs": {
+		"url": "https://github.com/yusukeshib/pi-token-counter/issues"
+	},
+	"files": [
+		"extensions/",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"check": "bun run typecheck && bun run biome:check",
+		"release": "bun publish --access public",
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"format:check": "biome format .",
+		"biome:check": "biome check ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.14",
+		"@earendil-works/pi-coding-agent": "^0.77.0",
+		"@types/bun": "^1.3.0",
+		"typescript": "^5.7.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"pi": {
+		"extensions": [
+			"./extensions"
+		]
+	}
+}
